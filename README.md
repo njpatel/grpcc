@@ -1,4 +1,17 @@
-# grpcc [![Circle CI](https://circleci.com/gh/njpatel/grpcc.svg?style=svg)](https://circleci.com/gh/njpatel/grpcc)
+# grpcc
+
+> [!IMPORTANT]
+> **Archived.** I no longer maintain grpcc. Thanks to everyone who used it, filed issues and contributed fixes.
+>
+> For command-line testing, use [grpcurl](https://github.com/fullstorydev/grpcurl). For an interactive way to browse services, build requests and inspect responses in your browser, try [grpcui](https://github.com/fullstorydev/grpcui).
+
+## Moving from grpcc
+
+To list services on a local plaintext server with reflection enabled, run `grpcurl -plaintext localhost:50051 list`. To inspect one, replace `list` with `describe package.Service`, using a service name from the list.
+
+If the server has reflection disabled, point grpcurl at your schema with `grpcurl -import-path ./protos -proto service.proto list`. Both tools accept local `.proto` files.
+
+## Original documentation
 
 `grpcc` is a flexible command-line client for any gRPC server for quick and easy testing of APIs. `grpcc` is written in nodejs but can talk to a gRPC service written in any language.
 
